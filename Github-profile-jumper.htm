@@ -1,0 +1,24 @@
+<head>
+  <link rel="stylesheet" href="CS.css">
+    <meta charset="UTF-8">
+</head>
+ <body>
+    <div>
+        <h1 class="Hello">Hello GitHub!</h1>
+    </div>
+    <br>
+   <div>
+       <h4>一个用于跳转GitHub账户详情的网页</h4>
+       <br>
+  <input type="text" placeholder="您的账户名" class="input" id="imput">
+  <input type="button" value="跳转" class="botton" onclick="Jump()">
+   </div>
+       <script language="javascript">
+         function Jump(){
+            location.href="https://github.com/"+document.getElementById("imput").value;
+         }
+       </script>
+    <a href="https://github.com">GitHub.com</a>
+     <br>
+     <h4>本页由Lin-64制作</h4>
+ </body>
